@@ -1,0 +1,20 @@
+/* Hanging indent for year-badge citation lines:
+   `2026` Title that wraps…
+   so wrapped lines align with the citation text, not under the badge. */
+.post-content p:has(> code:first-child) {
+    padding-left: 4.75em;
+    text-indent: -4.75em;
+}
+
+.post-content p:has(> code:first-child) > code:first-child {
+    margin-left: 0;
+    margin-right: 0.55em;
+    white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+    .post-content p:has(> code:first-child) {
+        padding-left: 4.25em;
+        text-indent: -4.25em;
+    }
+}
