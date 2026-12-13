@@ -53,8 +53,6 @@
     width: 160px;
     height: 160px;
     object-fit: cover;
-    /* Bias slightly upward so studio headroom above hair stays in frame */
-    object-position: center 42%;
 }
 
 @media (max-width: 640px) {
